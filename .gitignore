@@ -1,0 +1,18 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.o
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Build directories
+build/
+bin/
+
+# Specific project binaries
+riscv_decoder
